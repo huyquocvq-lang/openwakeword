@@ -1,0 +1,16 @@
+__tests__/
+__fixtures__/
+node_modules/
+*.log
+.DS_Store
+.gitignore
+tsconfig.json
+android/build/
+android/.gradle/
+android/local.properties
+ios/build/
+ios/Pods/
+*.xcworkspace
+.idea/
+.vscode/
+*.iml

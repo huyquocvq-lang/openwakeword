@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!--
+      The library declares RECORD_AUDIO so consuming apps inherit the
+      requirement automatically. Apps can keep declaring it themselves; the
+      manifest merger will collapse duplicates.
+    -->
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+
+</manifest>
